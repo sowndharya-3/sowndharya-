@@ -138,7 +138,8 @@ Product information → Analysis → AI recommendations → Marketing strategy
 | **seo9ine** | Project Manager & Full-Stack Developer | Sep 2026 – Present |
 | **amasQIS.ai** | UI/UX, Full-Stack & Implementation Engineer | Jan 2025 – Aug 2026 |
 
-At seo9ine, my work includes application development, requirement gathering, client communication, team coordination, API integration, testing and implementation. At amasQIS.ai, I began as an intern before moving into a full-time role involving CRM, AIOSOL, UI/UX and software implementation.
+At seo9ine, my work includes application development, requirement gathering, client communication, team coordination, API integration, testing and implementation. 
+At amasQIS.ai, I began as an intern before moving into a full-time role involving CRM, AIOSOL, UI/UX and software implementation.
 
 <details>
 <summary><b>Education and certifications</b></summary>
